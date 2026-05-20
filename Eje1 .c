@@ -3,18 +3,34 @@
 
 void main()
 {
-    int i, a, b, n, j;
+    int a, b, n, i,c,var,x ;
+    char r;
     
     printf("Bienvenido este programa imprime numeros \n");
     printf("Introduce el intervalo separado con una coma\n");
-    scanf("%d", "%d", &a, &b);
+    scanf("%d, %d", &a, &b);
     printf("Introduce la cantidad de numeros que quieres que se inpriman en pantalla\n ");
     scanf("%d" ,&n);
-    for(i=0; i<n; i++)
+     var= a-1;
+     x=a;
+    
+    while(x<b)
     {
-        for(j=a; j<=b; j++)
+        for(i=0; i<n && x <= b; i++)
         {
-            printf();
+            var= var+1;
+            printf("%d\n",var );
+             x=x+1;
+   
         }
+        printf("¿Desea continuar? s / n \n ");
+        scanf(" %c", &r);
+        if(r=='n')
+        {
+            x=b;
+            printf("FIN\n ");
+        }
+        
+        
     }
 }
