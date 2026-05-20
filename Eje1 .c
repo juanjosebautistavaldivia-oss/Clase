@@ -1,5 +1,5 @@
 #include <stdio.h>
-#define max_num 1000
+
 
 void main()
 {
@@ -14,23 +14,31 @@ void main()
      var= a-1;
      x=a;
     
-    while(x<b)
+    if(b<1001)
     {
-        for(i=0; i<n && x <= b; i++)
+        while(x<=b )
         {
-            var= var+1;
-            printf("%d\n",var );
-             x=x+1;
+            for(i=0; i<n && x <= b; i++)
+            {
+                var= var+1;
+                printf("%d\n",var );
+                 x=x+1;
    
-        }
-        printf("¿Desea continuar? s / n \n ");
-        scanf(" %c", &r);
-        if(r=='n')
-        {
-            x=b;
-            printf("FIN\n ");
-        }
+            }
+            printf("¿Desea continuar? s / n \n ");
+            scanf(" %c", &r);
+            if(r=='n')
+            {
+                x=b+1;
+                printf("FIN\n ");
+            }
         
         
+        }
     }
+    else
+    {
+      printf("El limite superior es 1000 intenta de nuevo  \n ");  
+    }
+   
 }
